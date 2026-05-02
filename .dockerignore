@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.git/
+.gitignore
+.python-version
+uv.lock
+nginx/
+docker-compose.yml
+README.md
